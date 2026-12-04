@@ -20,16 +20,16 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+        uses: actions/checkout@v6.0.2
 
       - name: Setup Node and Install Dependencies
-        uses: ./.github/actions/setup-install
+        uses: $/.github/actions/setup-install
 
       - name: Build
         run: yarn turbo run build
 
       - name: Upload Task Cache
-        uses: ./.github/actions/upload-task-cache
+        uses: $/.github/actions/upload-task-cache
         with:
           artifact-name: task-cache-build
           upload: ${{ inputs.cache-task }}

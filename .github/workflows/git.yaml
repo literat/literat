@@ -9,10 +9,10 @@ jobs:
     runs-on: ubuntu-24.04
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+        uses: actions/checkout@v6.0.2
 
       - name: Block fixup commit merge
-        uses: 13rac1/block-fixup-merge-action@bd5504fb9ca0253e109d98eb86b7debc01970cdc # v2.0.0
+        uses: 13rac1/block-fixup-merge-action@v2.0.0
 
   commitlint:
     name: 🧾 Commit Lint
@@ -22,12 +22,12 @@ jobs:
       HUSKY: 0
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+        uses: actions/checkout@v6.0.2
         with:
           fetch-depth: 0
 
       - name: Setup Node and Install Dependencies
-        uses: ./.github/actions/setup-install
+        uses: $/.github/actions/setup-install
 
       - name: Commits Check
         run: yarn lint:commit

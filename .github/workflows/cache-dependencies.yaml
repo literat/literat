@@ -27,14 +27,14 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd # v6
+        uses: actions/checkout@v6.0.2
 
       - name: Setup Node
-        uses: ./.github/actions/setup-node
+        uses: $/.github/actions/setup-node
 
       - name: Purge Yarn Caches
         if: ${{ inputs.purge_cache }}
-        uses: ./.github/actions/purge-cache
+        uses: $/.github/actions/purge-cache
         with:
           runner_os: ${{ runner.os }}
         env:
@@ -50,7 +50,7 @@ jobs:
       - name: Check Cache
         id: cache-check
         if: ${{ !inputs.purge_cache }}
-        uses: actions/cache@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5
+        uses: actions/cache@v5.0.5
         with:
           path: ${{ env.CACHE_PATH }}
           key: ${{ steps.cache-key.outputs.key }}
@@ -67,11 +67,11 @@ jobs:
 
       - name: Install Dependencies
         if: ${{ steps.should-rebuild.outputs.rebuild == 'true' }}
-        uses: ./.github/actions/deps-install
+        uses: $/.github/actions/deps-install
 
       - name: Save Cache
         if: ${{ steps.should-rebuild.outputs.rebuild == 'true' }}
-        uses: actions/cache/save@27d5ce7f107fe9357f9df03efb73ab90386fccae # v5
+        uses: actions/cache/save@v5.0.5
         with:
           path: ${{ env.CACHE_PATH }}
           key: ${{ steps.cache-key.outputs.key }}
@@ -80,7 +80,7 @@ jobs:
         if:
           ${{ !inputs.purge_cache && steps.should-rebuild.outputs.rebuild ==
           'true' }}
-        uses: ./.github/actions/purge-cache
+        uses: $/.github/actions/purge-cache
         with:
           runner_os: ${{ runner.os }}
           exclude_key: ${{ steps.cache-key.outputs.key }}
