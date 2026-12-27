@@ -9,6 +9,10 @@
   "commitMessagePrefix": "chore(deps): ",
   "packageRules": [
     {
+      "matchManagers": ["github-actions"],
+      "pinDigests": false
+    },
+    {
       "groupName": "netlify functions dependencies",
       "groupSlug": "netlify-functions-deps",
       "enabled": false,
