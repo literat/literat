@@ -10,7 +10,7 @@ permissions:
 jobs:
   merge-and-save:
     name: 🔄 Merge and Save Task Cache
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 5
     env:
       CACHE_PATH: ./.turbo/cache

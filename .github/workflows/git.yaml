@@ -6,7 +6,7 @@ on:
 jobs:
   block-fixup-merge:
     name: 🚫 Blocked Merge by Fixup
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     steps:
       - name: Checkout
         uses: actions/checkout@v6.0.2
@@ -16,7 +16,7 @@ jobs:
 
   commitlint:
     name: 🧾 Commit Lint
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     timeout-minutes: 5
     env:
       HUSKY: 0
@@ -34,7 +34,7 @@ jobs:
 
   verify-lockfile:
     name: 🔒 Actions Lockfile
-    runs-on: ubuntu-24.04
+    runs-on: ubuntu-26.04
     permissions:
       contents: read
     steps:
