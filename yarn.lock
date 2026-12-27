@@ -4042,9 +4042,9 @@ __metadata:
   linkType: hard
 
 "@fastify/busboy@npm:^3.1.1":
-  version: 3.2.0
-  resolution: "@fastify/busboy@npm:3.2.0"
-  checksum: 10/7d42b23eed18b1aaf2d2b1c77a5b76ec3606d59f5ddec31c04b144536be57478ed0c73e04768f11535b11a37b48aaaa0aed4904d5f18391ff90045c258e41acc
+  version: 3.2.7
+  resolution: "@fastify/busboy@npm:3.2.7"
+  checksum: 10/d97d5cc3d2100d0fec099244241fa7c3ce01da62ae445242636a57744a38f704ce0f81487affc32607deb33b3f50d578e3663e04ebd406753f1becacffddf07e
   languageName: node
   linkType: hard
 
