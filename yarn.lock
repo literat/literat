@@ -4401,11 +4401,11 @@ __metadata:
   linkType: hard
 
 "@hono/node-server@npm:^1.19.7":
-  version: 1.19.12
-  resolution: "@hono/node-server@npm:1.19.12"
+  version: 1.19.20
+  resolution: "@hono/node-server@npm:1.19.20"
   peerDependencies:
     hono: ^4
-  checksum: 10/aeb02f3c255cc9016d88ea4611eb105dbd8dca881b1b4e77256a41d6a18b8b45dd6f46ab35ef08becfa32e64c5ba77de7b5aa0af552e7fe67ce3079b94988c20
+  checksum: 10/1c81bab2046e28e1b85ed6658503344ecc1d376016e23d39da628e590f266e77f1a9843d65d79ff1cb1857f779110086d8011ae92e074ae7df7a22fe0adf986c
   languageName: node
   linkType: hard
 
