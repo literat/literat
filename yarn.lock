@@ -13369,10 +13369,10 @@ __metadata:
   languageName: node
   linkType: hard
 
-"core-js@npm:3.47.0":
-  version: 3.47.0
-  resolution: "core-js@npm:3.47.0"
-  checksum: 10/c02dc6a091c7e6799e3527dc06a428c44bbcff7f8f6ee700ff818b90aa2ebaf1f17b0234146e692811da97cda5a39a6095ecadec9fd1a74b1135103eb0e96cb1
+"core-js@npm:3.52.0":
+  version: 3.52.0
+  resolution: "core-js@npm:3.52.0"
+  checksum: 10/b9d592bc088efaf375cfa43fb37054ff9f9b0d19ff119298a403ac003f28f71c0795508bc2e0563db2b03430a5cf5980516bf3493683c389b74e55ac5ba42a66
   languageName: node
   linkType: hard
 
