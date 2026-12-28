@@ -29,7 +29,7 @@ jobs:
         run: yarn turbo run test:unit:ci
 
       - name: Publish Code Coverage
-        uses: coverallsapp/github-action@v2.3.6
+        uses: coverallsapp/github-action@v2.3.8
         with:
           github-token: ${{ github.token }}
           path-to-lcov: ./.coverage/lcov.info

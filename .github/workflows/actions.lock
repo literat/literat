@@ -42,7 +42,7 @@ workflows:
         - 'actions/checkout@v6.0.2'
         - 'actions/setup-node@v6.4.0'
         - 'actions/upload-artifact@v6.0.0'
-        - 'coverallsapp/github-action@v2.3.6'
+        - 'coverallsapp/github-action@v2.3.8'
 dependencies:
     '13rac1/block-fixup-merge-action@v2.0.0':
         ref: 'v2.0.0'
@@ -79,9 +79,9 @@ dependencies:
         commit: 'sha1-b7c566a772e6b6bfb58ed0dc250532a479d7789f'
         owner_id: 44036562
         repo_id: 192625955
-    'coverallsapp/github-action@v2.3.6':
-        ref: 'v2.3.6'
-        commit: 'sha1-648a8eb78e6d50909eff900e4ec85cab4524a45b'
+    'coverallsapp/github-action@v2.3.8':
+        ref: 'v2.3.8'
+        commit: 'sha1-8d6379e14d29928660c4ba802d8e85393440b329'
         owner_id: 16691566
         repo_id: 200696780
     'github/gh-actions-lock@verify/v0.5.1':
