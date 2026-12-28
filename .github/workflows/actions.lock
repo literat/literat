@@ -15,7 +15,7 @@ workflows:
     '.github/workflows/cache-tasks.yaml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v6.0.2'
-        - 'actions/download-artifact@v7.0.0'
+        - 'actions/download-artifact@v8.0.2'
     '.github/workflows/continuous-integration.yaml': []
     '.github/workflows/gate.yaml': []
     '.github/workflows/git.yaml':
@@ -64,9 +64,9 @@ dependencies:
         commit: 'sha1-3d3c42e5aac5ba805825da76410c181273ba90b1'
         owner_id: 44036562
         repo_id: 197814629
-    'actions/download-artifact@v7.0.0':
-        ref: 'v7.0.0'
-        commit: 'sha1-37930b1c2abaa49bbe596cd826c3c89aef350131'
+    'actions/download-artifact@v8.0.2':
+        ref: 'v8.0.2'
+        commit: 'sha1-9000827ccba6bdab643e8b6fd33ac0654aef8333'
         owner_id: 44036562
         repo_id: 192626254
     'actions/setup-node@v6.4.0':
