@@ -78,6 +78,7 @@
     "waait": "catalog:backend"
   },
   "devDependencies": {
+    "@alma-oss/textlint-rule-preset-alma": "catalog:lint",
     "@almacareer/remark-config": "catalog:lint",
     "@babel/core": "catalog:test",
     "@babel/eslint-parser": "catalog:test",
@@ -88,7 +89,6 @@
     "@commitlint/config-conventional": "catalog:lint",
     "@eslint/eslintrc": "catalog:lint",
     "@lmc-eu/prettier-config": "catalog:lint",
-    "@lmc-eu/textlint-rule-preset-lmc": "catalog:lint",
     "@testing-library/dom": "catalog:test",
     "@testing-library/jest-dom": "catalog:test",
     "@testing-library/react": "catalog:test",
