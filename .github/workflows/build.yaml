@@ -2,6 +2,10 @@ name: 🔍 Build Checks
 
 on:
   workflow_call:
+    outputs:
+      deploy:
+        description: 'Whether the site has to be deployed to Netlify'
+        value: ${{ jobs.build.outputs.deploy }}
     inputs:
       cache-task:
         description: 'Upload task cache as artifact'
@@ -14,19 +18,55 @@ jobs:
     name: 🏗️ Build App
     runs-on: ubuntu-26.04
     timeout-minutes: 10
+    outputs:
+      deploy: ${{ steps.affected.outputs.deploy }}
     env:
       HUSKY: 0
       TURBO_TELEMETRY_DISABLED: 1
+      # Build-time settings that Netlify used to provide from `netlify.toml`
+      GATSBY_URL: https://www.literat.dev
+      NETLIFY_SKIP_GATSBY_FUNCTIONS: true
 
     steps:
       - name: Checkout
         uses: actions/checkout@v7.0.1
+        with:
+          # `turbo --affected` needs the history between the base and the head, otherwise everything is affected
+          fetch-depth: 0
 
       - name: Setup Node and Install Dependencies
         uses: $/.github/actions/setup-install
 
+      # `main` is always deployed to production. A pull request is deployed only when the `build` task is affected,
+      # which is decided by its `inputs` in `turbo.json` (sources, functions, Gatsby files, ...).
+      - name: Detect whether the site is affected
+        id: affected
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = "push" ] && [ "$GITHUB_REF" = "refs/heads/main" ]; then
+            echo "deploy=true" >> "$GITHUB_OUTPUT"
+          elif [ "$GITHUB_EVENT_NAME" = "pull_request" ]; then
+            COUNT=$(yarn turbo run build --affected --dry=json | jq '[.tasks[] | select(.task == "build")] | length')
+            echo "Affected build tasks: $COUNT"
+            echo "deploy=$([ "$COUNT" -gt 0 ] && echo true || echo false)" >> "$GITHUB_OUTPUT"
+          else
+            echo "deploy=false" >> "$GITHUB_OUTPUT"
+          fi
+        env:
+          TURBO_SCM_BASE: ${{ github.event.pull_request.base.sha }}
+          TURBO_SCM_HEAD: ${{ github.sha }}
+
       - name: Build
         run: yarn turbo run build
+
+      # The site build is shared with the Deploy workflow, so it is not built again
+      - name: Upload Site Build
+        uses: actions/upload-artifact@v7.0.2
+        with:
+          name: site-build
+          path: public/
+          retention-days: 1
+          include-hidden-files: true
+          if-no-files-found: error
 
       - name: Upload Task Cache
         uses: $/.github/actions/upload-task-cache

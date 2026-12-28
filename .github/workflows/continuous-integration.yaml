@@ -35,6 +35,35 @@ jobs:
     with:
       cache-task: ${{ github.event_name != 'pull_request' }}
 
+  announce-deploy:
+    name: 📣 Announce Deploy
+    needs: build-checks
+    # Only for PRs from this repository, a token of a fork cannot comment or reach the Netlify secrets.
+    # Announced after the build: the build decides whether the site is affected
+    if:
+      ${{ github.event_name == 'pull_request' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      needs.build-checks.outputs.deploy == 'true' }}
+    uses: ./.github/workflows/announce-deploy.yaml
+    permissions:
+      contents: read
+      pull-requests: write
+
+  deploy:
+    name: 🚀 Deploy
+    needs: [build-checks, announce-deploy]
+    # The announcement is optional: a skipped (main) or failed one must not block the deploy
+    if:
+      ${{ !cancelled() && needs.build-checks.result == 'success' &&
+      needs.build-checks.outputs.deploy == 'true' && (github.event_name ==
+      'push' || github.event.pull_request.head.repo.full_name ==
+      github.repository) }}
+    uses: ./.github/workflows/deploy.yaml
+    secrets: inherit
+    permissions:
+      contents: read
+      pull-requests: write
+
   post-reviews:
     name: 📄 Post Reviews
     uses: ./.github/workflows/review.yaml
@@ -71,7 +100,7 @@ jobs:
 
   ready-to-integrate:
     name: 🚢 Ready to Integrate
-    needs: [git-checks, build-checks, code-quality-gate]
+    needs: [git-checks, build-checks, deploy, code-quality-gate]
     if: always()
     uses: ./.github/workflows/gate.yaml
     with:
