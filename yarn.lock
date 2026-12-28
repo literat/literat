@@ -1416,6 +1416,17 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@babel/plugin-syntax-jsx@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-syntax-jsx@npm:8.1.5"
+  dependencies:
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+  peerDependencies:
+    "@babel/core": ^8.0.0
+  checksum: 10/d53f9541e6975f2f8a0edc08cf02a1a33af64f14ea6043634b21d185dde58d0ae6dfb8537dfe01eb5a8216ff3e8c7d75e3ecd37b2d84c05b7cc2cd3684cf9a17
+  languageName: node
+  linkType: hard
+
 "@babel/plugin-syntax-logical-assignment-operators@npm:^7.10.4":
   version: 7.10.4
   resolution: "@babel/plugin-syntax-logical-assignment-operators@npm:7.10.4"
@@ -2510,14 +2521,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-transform-react-display-name@npm:^7.29.17":
-  version: 7.29.17
-  resolution: "@babel/plugin-transform-react-display-name@npm:7.29.17"
+"@babel/plugin-transform-react-display-name@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-react-display-name@npm:8.1.5"
   dependencies:
-    "@babel/helper-plugin-utils": "npm:^7.29.17"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
   peerDependencies:
-    "@babel/core": ^7.0.0-0
-  checksum: 10/562c77865b033c62517869ec1c1d8aa09bcfa0023bda35945886a664bd4d03b477d74d636f43fdd52a8e24160b4bd573c6536a84f44f6ba16d357fd63121034a
+    "@babel/core": ^8.0.0
+  checksum: 10/59aca744a688a59a4581d47b9e7cbb201a104f3bd1c89bb3d4ab17b32a6f6348155f8272e1452c852b83b1ff580366e930dd3599fee6e1ee1f935f53df454f39
   languageName: node
   linkType: hard
 
@@ -2532,14 +2543,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-transform-react-jsx-development@npm:^7.29.17":
-  version: 7.29.17
-  resolution: "@babel/plugin-transform-react-jsx-development@npm:7.29.17"
+"@babel/plugin-transform-react-jsx-development@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-react-jsx-development@npm:8.1.5"
   dependencies:
-    "@babel/plugin-transform-react-jsx": "npm:^7.29.17"
+    "@babel/plugin-transform-react-jsx": "npm:^8.1.5"
   peerDependencies:
-    "@babel/core": ^7.0.0-0
-  checksum: 10/ade770995b66d2286d0c9ed63da39e416133fc2674d0dc2182c21dc929caf3eeaea266356a4b68abd29e05063704bdd4b48e67fbc8405b3a8c46af90b03a718c
+    "@babel/core": ^8.0.0
+  checksum: 10/1b680479b51bc21928c5a50cb4fe752ad7560b633c8ea84be5b7db14442c5a88c739aef0427fd4dc422bd1a370e892c433b4da71e9e37775be6a1cdd9f7f0778
   languageName: node
   linkType: hard
 
@@ -2558,18 +2569,18 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-transform-react-jsx@npm:^7.29.17":
-  version: 7.29.17
-  resolution: "@babel/plugin-transform-react-jsx@npm:7.29.17"
+"@babel/plugin-transform-react-jsx@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-react-jsx@npm:8.1.5"
   dependencies:
-    "@babel/helper-annotate-as-pure": "npm:^7.29.17"
-    "@babel/helper-module-imports": "npm:^7.29.17"
-    "@babel/helper-plugin-utils": "npm:^7.29.17"
-    "@babel/plugin-syntax-jsx": "npm:^7.29.17"
-    "@babel/types": "npm:^7.29.17"
+    "@babel/helper-annotate-as-pure": "npm:^8.1.5"
+    "@babel/helper-module-imports": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/plugin-syntax-jsx": "npm:^8.1.5"
+    "@babel/types": "npm:^8.1.5"
   peerDependencies:
-    "@babel/core": ^7.0.0-0
-  checksum: 10/fb9f759db762fc9d19b16146e7f244b6744242597a87358f5d66cee1fa1b5aeff9ffe8caefac5d7d2dc98e1c3e83aaeeb30db13a65c201575dff422514fb3c11
+    "@babel/core": ^8.0.0
+  checksum: 10/0ac6bf93aeeac53b687a32ebed525f673f606c92e91a4913a1d6430870a12f3675995b1a1bab243ce384ee3dcfc03794e22d7dac78d7c86c13c62b456dfa184f
   languageName: node
   linkType: hard
 
@@ -2585,15 +2596,15 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/plugin-transform-react-pure-annotations@npm:^7.29.17":
-  version: 7.29.17
-  resolution: "@babel/plugin-transform-react-pure-annotations@npm:7.29.17"
+"@babel/plugin-transform-react-pure-annotations@npm:^8.1.5":
+  version: 8.1.5
+  resolution: "@babel/plugin-transform-react-pure-annotations@npm:8.1.5"
   dependencies:
-    "@babel/helper-annotate-as-pure": "npm:^7.29.17"
-    "@babel/helper-plugin-utils": "npm:^7.29.17"
+    "@babel/helper-annotate-as-pure": "npm:^8.1.5"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
   peerDependencies:
-    "@babel/core": ^7.0.0-0
-  checksum: 10/7a4f8c9fc0563687146bbebe2779e7df3192591e974cabee3663e17338bda7e791b72733e3168b06f76ab6f7297ae10ce736ed548598ffd6f8bc6e7480e0139d
+    "@babel/core": ^8.0.0
+  checksum: 10/70b20e9e3cb96674540cc5d986ed6285378ad9c8ace66a7ba69d6b36d039cdc4e4fc5bed0435fa3df7ed2461e6a9ca58e37e4f438f94e36c9b180afb34615faa
   languageName: node
   linkType: hard
 
@@ -3101,19 +3112,19 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/preset-react@npm:7.29.17":
-  version: 7.29.17
-  resolution: "@babel/preset-react@npm:7.29.17"
+"@babel/preset-react@npm:8.1.5":
+  version: 8.1.5
+  resolution: "@babel/preset-react@npm:8.1.5"
   dependencies:
-    "@babel/helper-plugin-utils": "npm:^7.29.17"
-    "@babel/helper-validator-option": "npm:^7.29.17"
-    "@babel/plugin-transform-react-display-name": "npm:^7.29.17"
-    "@babel/plugin-transform-react-jsx": "npm:^7.29.17"
-    "@babel/plugin-transform-react-jsx-development": "npm:^7.29.17"
-    "@babel/plugin-transform-react-pure-annotations": "npm:^7.29.17"
+    "@babel/helper-plugin-utils": "npm:^8.1.5"
+    "@babel/helper-validator-option": "npm:^8.1.5"
+    "@babel/plugin-transform-react-display-name": "npm:^8.1.5"
+    "@babel/plugin-transform-react-jsx": "npm:^8.1.5"
+    "@babel/plugin-transform-react-jsx-development": "npm:^8.1.5"
+    "@babel/plugin-transform-react-pure-annotations": "npm:^8.1.5"
   peerDependencies:
-    "@babel/core": ^7.0.0-0
-  checksum: 10/74d2b24fb746820c8c74289829c55bf589555628e6d1f33593122ee712eb4b04a2842ec4c2d7de313359d464f5962a725186b7696ea2f56e1b98f2538cc2a27f
+    "@babel/core": ^8.0.0
+  checksum: 10/5981a1dd853f7fb9bf40c0ab0afc4964b38663b77172c747c762f4a4aec27325f4f98a5f44efac4d7b22503033eb7465eaac6bbeb7a10b76750b48221abca6d2
   languageName: node
   linkType: hard
 
