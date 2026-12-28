@@ -62,7 +62,7 @@ jobs:
           fi
 
       - name: Save Merged Cache
-        uses: actions/cache/save@v5.1.0
+        uses: actions/cache/save@v6.1.0
         with:
           path: ${{ env.CACHE_PATH }}
           key: ${{ runner.os }}-Task-main
