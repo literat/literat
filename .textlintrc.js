@@ -1,6 +1,6 @@
 module.exports = {
   rules: {
-    '@lmc-eu/textlint-rule-preset-lmc': {
+    '@alma-oss/textlint-rule-preset-alma': {
       'title-case': {
         headingLevels: [6],
       },

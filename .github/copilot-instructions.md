@@ -80,7 +80,7 @@ yarn post            # Interactive post creation wizard
 - ESLint extends `wesbos` config with MDX support (see `eslint.config.mjs`)
 - Prettier config from `@lmc-eu/prettier-config`
 - Markdown linting with remark (config: `@almacareer/remark-config`)
-- Text linting with textlint (preset: `@lmc-eu/textlint-rule-preset-lmc`)
+- Text linting with textlint (preset: `@alma-oss/textlint-rule-preset-alma`)
 - Commitlint enforces conventional commits (ignores Renovate’s
   `chore(deps): Update`)
 
