@@ -1,0 +1,36 @@
+name: 📣 Announce Deploy
+
+on:
+  workflow_call:
+    inputs:
+      state:
+        description:
+          'pending to announce the deploy, skipped to close the announcement
+          when it will not happen'
+        required: false
+        type: string
+        default: pending
+
+# Creates the deploy comment right away, so it sits near the top of the PR and is only updated later
+jobs:
+  announce:
+    name: 📣 Announcing
+    # Optional: a token of a pull request from a fork cannot write comments
+    continue-on-error: true
+    runs-on: ubuntu-26.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      pull-requests: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+          sparse-checkout: .github/actions/deploy-comment/
+
+      - name: Comment deploy state
+        uses: $/.github/actions/deploy-comment
+        with:
+          state: ${{ inputs.state }}
+          token: ${{ github.token }}

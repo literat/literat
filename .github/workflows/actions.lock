@@ -3,6 +3,9 @@
 # Docs: https://gh.io/actions-lockfile
 version: 'v0.0.3'
 workflows:
+    '.github/workflows/announce-deploy.yaml':
+        - 'actions/checkout@v7.0.1'
+        - 'actions/github-script@v9.0.0'
     '.github/workflows/build.yaml':
         - 'actions/cache@v6.1.0'
         - 'actions/checkout@v7.0.1'
@@ -17,6 +20,12 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'actions/download-artifact@v8.0.2'
     '.github/workflows/continuous-integration.yaml': []
+    '.github/workflows/deploy.yaml':
+        - 'actions/cache@v6.1.0'
+        - 'actions/checkout@v7.0.1'
+        - 'actions/download-artifact@v8.0.2'
+        - 'actions/github-script@v9.0.0'
+        - 'actions/setup-node@v7.2.0'
     '.github/workflows/gate.yaml': []
     '.github/workflows/git.yaml':
         - '13rac1/block-fixup-merge-action@v2.0.0'
@@ -63,6 +72,11 @@ dependencies:
         commit: 'sha1-9000827ccba6bdab643e8b6fd33ac0654aef8333'
         owner_id: 44036562
         repo_id: 192626254
+    'actions/github-script@v9.0.0':
+        ref: 'v9.0.0'
+        commit: 'sha1-3a2844b7e9c422d3c10d287c895573f7108da1b3'
+        owner_id: 44036562
+        repo_id: 205262760
     'actions/setup-node@v7.2.0':
         ref: 'v7.2.0'
         commit: 'sha1-8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce'

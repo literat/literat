@@ -1,8 +1,22 @@
 {
   "$schema": "https://turborepo.com/schema.json",
+  "futureFlags": {
+    "affectedUsingTaskInputs": true
+  },
   "tasks": {
     "build": {
       "dependsOn": [],
+      "inputs": [
+        "src/**",
+        "static/**",
+        "functions/**",
+        "gatsby-*",
+        "tsconfig.json",
+        "netlify.toml",
+        ".github/workflows/deploy.yaml",
+        ".github/workflows/announce-deploy.yaml",
+        ".github/actions/deploy-comment/**"
+      ],
       "outputs": [".cache/**", "public/**"]
     },
     "types": {
